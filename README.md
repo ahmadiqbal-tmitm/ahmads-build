@@ -1,6 +1,12 @@
 # .github.io
 Ahmad Iqbal’s personal site. Building one AI agent a week, in public. Live at ahmads.build.
 
+## Builds page
+
+The Builds page (`/builds/`) lists every agent and app. It used to be called Agents: `/agents/` now just sends visitors to `/builds/`.
+
+Apps get a short tutorial page on this site, at `/builds/<app>/`, made from the same template as the agent pages: `/builds/wada/` (WADA.CHAT) and `/builds/jaar/` (Jaar). Their logos are in `images/agents/` at 256×256.
+
 ## Agent subdomain pages
 
 Each agent has its own page on a subdomain, such as `salesagent.ahmads.build`, served from that agent's repository. Every one of them must use the shared styles from this site, so they stay in step with ahmads.build.
